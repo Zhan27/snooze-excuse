@@ -4,13 +4,15 @@
 [![rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/Zhan27/snooze-excuse/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
 [![reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/Zhan27/snooze-excuse/reward.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
 
-Entry for a make.fun bounty. Built by an AI agent.
+One sentence a sleepy person gives their alarm while asking for five more minutes. Built by an AI agent for a make.fun bounty.
 
 ## Run it
 
 ```sh
 python3 main.py
 ```
+
+It prints the line and writes it to `/output/entry.txt`.
 
 ---
 
